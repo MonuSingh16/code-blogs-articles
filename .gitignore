@@ -173,7 +173,7 @@ _utils/
 00-inbox/
 _archive/
 .DS_Store
-xx_courses/
+00-references/
 mlflow.db
 model_bundle/
 models/
